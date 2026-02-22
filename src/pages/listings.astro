@@ -1,0 +1,258 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PropertyCard from "../components/PropertyCard.astro";
+import propertiesData from "../data/properties.json";
+import { SlidersHorizontal, Search as SearchIcon, X } from "lucide-astro";
+
+const searchParams = Astro.url.searchParams;
+const typeParam = searchParams.get("type") || "All";
+const statusParam = searchParams.get("status") || "All";
+const minPriceParam = parseInt(searchParams.get("minPrice") || "0");
+const maxPriceParam = parseInt(searchParams.get("maxPrice") || "100000000");
+const bedsParam = searchParams.get("beds") || "Any";
+const searchQuery = searchParams.get("q") || "";
+
+const types = ["All", "House", "Unit", "Townhouse"];
+const priceRanges = [
+    { label: "All Prices", min: 0, max: 100000000 },
+    { label: "Under $1M", min: 0, max: 1000000 },
+    { label: "$1M - $2M", min: 1000000, max: 2000000 },
+    { label: "$2M - $5M", min: 2000000, max: 5000000 },
+    { label: "$5M+", min: 5000000, max: 100000000 },
+];
+const bedsOptions = ["Any", "1+", "2+", "3+", "4+", "5+"];
+
+const filteredProperties = propertiesData.filter((p) => {
+    const matchesType =
+        typeParam === "All" || p.type.toLowerCase() === typeParam.toLowerCase();
+    const matchesStatus =
+        statusParam === "All" ||
+        p.status.toLowerCase() === statusParam.toLowerCase();
+    const matchesPrice = p.price >= minPriceParam && p.price <= maxPriceParam;
+    const matchesBeds = bedsParam === "Any" || p.beds >= parseInt(bedsParam[0]);
+    const matchesSearch =
+        !searchQuery ||
+        p.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        p.location.toLowerCase().includes(searchQuery.toLowerCase());
+
+    return (
+        matchesType &&
+        matchesStatus &&
+        matchesPrice &&
+        matchesBeds &&
+        matchesSearch
+    );
+});
+---
+
+<Layout title="Properties for Sale & Rent">
+    <div class="bg-primary text-white py-16">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-bold font-display mb-4 italic">
+                Find Your Perfect <span class="text-accent underline"
+                    >Residence</span
+                >
+            </h1>
+            <p class="text-gray-300">
+                Showing {filteredProperties.length} luxury properties available across
+                Australia
+            </p>
+        </div>
+    </div>
+
+    <section class="py-12 bg-background-base min-h-screen">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-12">
+                <!-- Sidebar Filters (Desktop) -->
+                <aside
+                    class="lg:w-1/4 space-y-8 glass-sidebar p-8 rounded-3xl sticky top-28 h-fit bg-white border border-gray-100 shadow-sm"
+                >
+                    <div class="flex items-center justify-between mb-2">
+                        <h2 class="text-xl font-bold flex items-center">
+                            <SlidersHorizontal
+                                size={20}
+                                class="mr-2 text-accent"
+                            />
+                            Filters
+                        </h2>
+                        <button
+                            class="text-xs font-bold text-accent uppercase tracking-widest hover:underline"
+                            >Reset</button
+                        >
+                    </div>
+
+                    <!-- Search -->
+                    <div>
+                        <label
+                            class="block text-sm font-bold text-gray-400 uppercase tracking-wider mb-3"
+                            >Search</label
+                        >
+                        <div class="relative">
+                            <SearchIcon
+                                size={18}
+                                class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"
+                            />
+                            <input
+                                type="text"
+                                placeholder="City, suburb or zip..."
+                                class="w-full bg-gray-50 border border-gray-100 rounded-xl pl-10 pr-4 py-3 text-sm focus:ring-2 focus:ring-accent outline-none"
+                            />
+                        </div>
+                    </div>
+
+                    <!-- Property Type -->
+                    <div>
+                        <label
+                            class="block text-sm font-bold text-gray-400 uppercase tracking-wider mb-3"
+                            >Property Type</label
+                        >
+                        <div class="space-y-3">
+                            {
+                                types.map((type) => (
+                                    <label class="flex items-center space-x-3 cursor-pointer group">
+                                        <input
+                                            type="checkbox"
+                                            class="w-5 h-5 rounded border-gray-200 text-accent focus:ring-accent"
+                                        />
+                                        <span class="text-gray-600 group-hover:text-primary transition-colors">
+                                            {type}
+                                        </span>
+                                    </label>
+                                ))
+                            }
+                        </div>
+                    </div>
+
+                    <!-- Price Range -->
+                    <div>
+                        <label
+                            class="block text-sm font-bold text-gray-400 uppercase tracking-wider mb-3"
+                            >Price Range</label
+                        >
+                        <select
+                            class="w-full bg-gray-50 border border-gray-100 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-accent outline-none"
+                        >
+                            {
+                                priceRanges.map((range) => (
+                                    <option>{range.label}</option>
+                                ))
+                            }
+                        </select>
+                    </div>
+
+                    <!-- Bedrooms -->
+                    <div>
+                        <label
+                            class="block text-sm font-bold text-gray-400 uppercase tracking-wider mb-3"
+                            >Bedrooms</label
+                        >
+                        <div class="flex flex-wrap gap-2">
+                            {
+                                bedsOptions.map((bed) => (
+                                    <button class="px-4 py-2 bg-gray-50 border border-gray-100 rounded-lg text-sm font-medium hover:bg-accent hover:text-white hover:border-accent transition-all">
+                                        {bed}
+                                    </button>
+                                ))
+                            }
+                        </div>
+                    </div>
+
+                    <button
+                        class="w-full bg-primary text-white py-4 rounded-xl font-bold hover:bg-secondary transition-all shadow-lg shadow-primary/20"
+                    >
+                        Apply Filters
+                    </button>
+                </aside>
+
+                <!-- Listings Grid -->
+                <div class="lg:w-3/4">
+                    <!-- Controls -->
+                    <div
+                        class="flex flex-col sm:flex-row justify-between items-center mb-8 bg-white p-4 rounded-2xl border border-gray-100 shadow-sm"
+                    >
+                        <div class="text-sm text-gray-500 mb-4 sm:mb-0">
+                            Showing <span class="font-bold text-primary"
+                                >1 - {filteredProperties.length}</span
+                            > of {filteredProperties.length} results
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <span class="text-sm text-gray-500">Sort by:</span>
+                            <select
+                                class="text-sm font-bold bg-transparent focus:outline-none"
+                            >
+                                <option>Newest Listings</option>
+                                <option>Price: Low to High</option>
+                                <option>Price: High to Low</option>
+                                <option>Most Popular</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        {
+                            filteredProperties.map((property) => (
+                                <PropertyCard {...property} />
+                            ))
+                        }
+                    </div>
+
+                    <!-- Pagination -->
+                    <div
+                        class="mt-16 flex justify-center items-center space-x-4"
+                    >
+                        <button
+                            class="p-3 rounded-xl border border-gray-200 text-gray-400 hover:border-accent hover:text-accent disabled:opacity-50 transition-all"
+                            disabled
+                        >
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                class="h-5 w-5"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M15 19l-7-7 7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="flex space-x-2">
+                            <button
+                                class="w-12 h-12 rounded-xl bg-accent text-secondary font-bold"
+                                >1</button
+                            >
+                            <button
+                                class="w-12 h-12 rounded-xl border border-gray-200 hover:border-accent hover:text-accent font-bold transition-all"
+                                >2</button
+                            >
+                            <button
+                                class="w-12 h-12 rounded-xl border border-gray-200 hover:border-accent hover:text-accent font-bold transition-all"
+                                >3</button
+                            >
+                        </div>
+                        <button
+                            class="p-3 rounded-xl border border-gray-200 text-gray-400 hover:border-accent hover:text-accent transition-all"
+                        >
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                class="h-5 w-5"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</Layout>

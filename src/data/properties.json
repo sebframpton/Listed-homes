@@ -1,0 +1,379 @@
+[
+  {
+    "id": "1",
+    "title": "Modern Luxury Villa",
+    "price": 2450000,
+    "location": "Broadbeach, QLD",
+    "status": "sale",
+    "coordinates": [
+      -28.0167,
+      153.4333
+    ],
+    "type": "House",
+    "beds": 5,
+    "baths": 4,
+    "parking": 3,
+    "area": 450,
+    "image": "https://images.pexels.com/photos/8134745/pexels-photo-8134745.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    "gallery": [
+      "https://images.pexels.com/photos/8134745/pexels-photo-8134745.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/19689230/pexels-photo-19689230.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/18285887/pexels-photo-18285887.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/8135502/pexels-photo-8135502.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+    ],
+    "featured": true,
+    "description": "Exquisite modern villa with breathtaking ocean views. This architectural masterpiece features open-plan living, a gourmet kitchen, and a private infinity pool.",
+    "features": [
+      "Ocean View",
+      "Infinity Pool",
+      "Gourmet Kitchen",
+      "Smart Home System",
+      "Wine Cellar"
+    ],
+    "agent": {
+      "name": "Sarah Jenkins",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200",
+      "phone": "+61 400 123 456",
+      "email": "sarah@listedhomes.com"
+    }
+  },
+  {
+    "id": "2",
+    "title": "Contemporary Penthouse",
+    "price": 1850000,
+    "location": "Melbourne, VIC",
+    "status": "sale",
+    "coordinates": [
+      -37.8136,
+      144.9631
+    ],
+    "type": "Unit",
+    "beds": 3,
+    "baths": 2,
+    "parking": 2,
+    "area": 180,
+    "image": "https://www.pexels.com/photo/architectural-house-in-front-of-a-pool-13620065/",
+    "gallery": [
+      "https://www.pexels.com/photo/architectural-house-in-front-of-a-pool-13620065/",
+      "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/10099318/pexels-photo-10099318.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/31737843/pexels-photo-31737843.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+    ],
+    "featured": true,
+    "description": "Stunning penthouse in the heart of CBD. Floor-to-ceiling windows offer panoramic city skyline views. High-end finishes throughout.",
+    "features": [
+      "City Views",
+      "Gym Access",
+      "Concierge",
+      "Miele Appliances",
+      "Balcony"
+    ],
+    "agent": {
+      "name": "Michael Chen",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+      "phone": "+61 411 987 654",
+      "email": "michael@listedhomes.com"
+    }
+  },
+  {
+    "id": "3",
+    "title": "Heritage Townhouse",
+    "price": 1250000,
+    "location": "Paddington, NSW",
+    "status": "sale",
+    "coordinates": [
+      -33.8824,
+      151.2292
+    ],
+    "type": "Townhouse",
+    "beds": 3,
+    "baths": 2,
+    "parking": 1,
+    "area": 220,
+    "image": "https://images.pexels.com/photos/18729246/pexels-photo-18729246.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    "gallery": [
+      "https://images.pexels.com/photos/18729246/pexels-photo-18729246.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/2227832/pexels-photo-2227832.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/7746613/pexels-photo-7746613.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/20439293/pexels-photo-20439293.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+    ],
+    "featured": true,
+    "description": "Beautifully restored heritage terrace in a quiet street. Original features combined with modern updates for a perfect city lifestyle.",
+    "features": [
+      "Garden",
+      "Fireplace",
+      "High Ceilings",
+      "Near Transport",
+      "Internal Laundry"
+    ],
+    "agent": {
+      "name": "Emma Thompson",
+      "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200",
+      "phone": "+61 422 333 444",
+      "email": "emma@listedhomes.com"
+    }
+  },
+  {
+    "id": "4",
+    "title": "Sun-Drenched Coastal Retreat",
+    "price": 3100000,
+    "location": "Noosa Heads, QLD",
+    "status": "sale",
+    "coordinates": [
+      -26.3918,
+      153.1091
+    ],
+    "type": "House",
+    "beds": 4,
+    "baths": 3,
+    "parking": 2,
+    "area": 320,
+    "image": "https://lc4vtuyixjnkm.ok.kimi.link/listing-3.jpg",
+    "gallery": [
+      "https://lc4vtuyixjnkm.ok.kimi.link/listing-3.jpg",
+      "https://images.pexels.com/photos/6035357/pexels-photo-6035357.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/4713242/pexels-photo-4713242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://www.freepik.com/free-photo/old-roof-architecture-quebec-city_26767914.htm#fromView=search&page=2&position=7&uuid=6e7a4b91-6872-40b9-8f05-edbcb0aa9a02&query=homes+australia"
+    ],
+    "featured": true,
+    "description": "Experience coastal living at its finest. This sun-drenched home is just steps away from the beach and National Park.",
+    "features": [
+      "Walk to Beach",
+      "Solar Panels",
+      "Deck",
+      "Outdoor Shower",
+      "Open Plan"
+    ],
+    "agent": {
+      "name": "Sarah Jenkins",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200",
+      "phone": "+61 400 123 456",
+      "email": "sarah@listedhomes.com"
+    }
+  },
+  {
+    "id": "5",
+    "title": "Chic Urban Loft",
+    "price": 950000,
+    "location": "Surry Hills, NSW",
+    "status": "sale",
+    "coordinates": [
+      -33.8847,
+      151.21
+    ],
+    "type": "Unit",
+    "beds": 2,
+    "baths": 1,
+    "parking": 1,
+    "area": 95,
+    "image": "https://images.pexels.com/photos/13041118/pexels-photo-13041118.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    "gallery": [
+      "https://images.pexels.com/photos/13041118/pexels-photo-13041118.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/7587827/pexels-photo-7587827.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/14495889/pexels-photo-14495889.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/18254581/pexels-photo-18254581.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+    ],
+    "featured": true,
+    "description": "A stylish urban loft with industrial features. Exposed brickwork and large windows create a unique living space in a vibrant neighbourhood.",
+    "features": [
+      "Exposed Brick",
+      "Polished Concrete",
+      "Prime Location",
+      "Pet Friendly",
+      "Storage"
+    ],
+    "agent": {
+      "name": "Michael Chen",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+      "phone": "+61 411 987 654",
+      "email": "michael@listedhomes.com"
+    }
+  },
+  {
+    "id": "6",
+    "title": "Family Waterfront Home",
+    "price": 4200000,
+    "location": "Mosman, NSW",
+    "status": "sale",
+    "coordinates": [
+      -33.8322,
+      151.2333
+    ],
+    "type": "House",
+    "beds": 6,
+    "baths": 5,
+    "parking": 4,
+    "area": 600,
+    "image": "https://images.pexels.com/photos/8134821/pexels-photo-8134821.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    "gallery": [
+      "https://images.pexels.com/photos/8134821/pexels-photo-8134821.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/8583697/pexels-photo-8583697.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/19227216/pexels-photo-19227216.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/33837741/pexels-photo-33837741.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+    ],
+    "featured": true,
+    "description": "Luxury waterfront estate with private jetty. Panoramic views of Sydney Harbour and multiple entertaining areas.",
+    "features": [
+      "Waterfront",
+      "Private Jetty",
+      "Home Cinema",
+      "Guest Suite",
+      "Security System"
+    ],
+    "agent": {
+      "name": "Emma Thompson",
+      "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200",
+      "phone": "+61 422 333 444",
+      "email": "emma@listedhomes.com"
+    }
+  },
+  {
+    "id": "7",
+    "title": "Modern Executive Studio",
+    "price": 750,
+    "location": "Brisbane City, QLD",
+    "status": "rent",
+    "coordinates": [
+      -27.4698,
+      153.0251
+    ],
+    "type": "Unit",
+    "beds": 1,
+    "baths": 1,
+    "parking": 1,
+    "area": 65,
+    "image": "https://images.pexels.com/photos/17672408/pexels-photo-17672408.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    "gallery": [
+      "https://images.pexels.com/photos/17672408/pexels-photo-17672408.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/6447392/pexels-photo-6447392.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/29923543/pexels-photo-29923543.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/6920614/pexels-photo-6920614.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+    ],
+    "featured": false,
+    "description": "High-floor studio with amazing city views. Perfect for young professionals seeking city convenience.",
+    "features": [
+      "City Views",
+      "Pool",
+      "Gym",
+      "Air Conditioning",
+      "Dishwasher"
+    ],
+    "agent": {
+      "name": "Michael Chen",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+      "phone": "+61 411 987 654",
+      "email": "michael@listedhomes.com"
+    }
+  },
+  {
+    "id": "8",
+    "title": "Spacious Suburban Family Home",
+    "price": 850,
+    "location": "Sunnybank, QLD",
+    "status": "rent",
+    "coordinates": [
+      -27.5786,
+      153.0617
+    ],
+    "type": "House",
+    "beds": 4,
+    "baths": 2,
+    "parking": 2,
+    "area": 210,
+    "image": "https://images.pexels.com/photos/3555615/pexels-photo-3555615.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    "gallery": [
+      "https://images.pexels.com/photos/3555615/pexels-photo-3555615.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/8583697/pexels-photo-8583697.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/6585767/pexels-photo-6585767.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/18254581/pexels-photo-18254581.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+    ],
+    "featured": false,
+    "description": "A comfortable family home in a quiet neighbourhood. Large backyard and close to schools.",
+    "features": [
+      "Backyard",
+      "Secure Parking",
+      "Built-in Wardrobes",
+      "Close to Schools"
+    ],
+    "agent": {
+      "name": "Sarah Jenkins",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200",
+      "phone": "+61 400 123 456",
+      "email": "sarah@listedhomes.com"
+    }
+  },
+  {
+    "id": "9",
+    "title": "Sleek Modern Townhouse",
+    "price": 850000,
+    "location": "Southbank, VIC",
+    "status": "sale",
+    "coordinates": [
+      -37.8228,
+      144.9628
+    ],
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 2,
+    "parking": 1,
+    "area": 110,
+    "image": "https://images.pexels.com/photos/28935961/pexels-photo-28935961.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    "gallery": [
+      "https://images.pexels.com/photos/28935961/pexels-photo-28935961.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/10099318/pexels-photo-10099318.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/16249146/pexels-photo-16249146.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+    ],
+    "featured": false,
+    "description": "Two-story townhouse with high-end finishes. Walk to Melbourne's best restaurants and galleries.",
+    "features": [
+      "Balcony",
+      "Floor-to-Ceiling Windows",
+      "Miele Kitchen",
+      "Walk-in Robe"
+    ],
+    "agent": {
+      "name": "Michael Chen",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+      "phone": "+61 411 987 654",
+      "email": "michael@listedhomes.com"
+    }
+  },
+  {
+    "id": "10",
+    "title": "Minimalist Garden Apartment",
+    "price": 650000,
+    "location": "North Adelaide, SA",
+    "status": "sale",
+    "coordinates": [
+      -34.9069,
+      138.5936
+    ],
+    "type": "Unit",
+    "beds": 1,
+    "baths": 1,
+    "parking": 1,
+    "area": 75,
+    "image": "https://images.pexels.com/photos/7587880/pexels-photo-7587880.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    "gallery": [
+      "https://images.pexels.com/photos/7587880/pexels-photo-7587880.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/6035357/pexels-photo-6035357.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/6585767/pexels-photo-6585767.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "https://images.pexels.com/photos/2983198/pexels-photo-2983198.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+    ],
+    "featured": false,
+    "description": "Ground floor apartment with a private courtyard garden. Calm and peaceful living in a boutique block.",
+    "features": [
+      "Private Courtyard",
+      "Fully Renovated",
+      "Storage Cage",
+      "Aircon"
+    ],
+    "agent": {
+      "name": "Emma Thompson",
+      "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200",
+      "phone": "+61 422 333 444",
+      "email": "emma@listedhomes.com"
+    }
+  }
+]

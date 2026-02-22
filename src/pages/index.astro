@@ -1,0 +1,225 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/Hero.astro";
+import PropertyCard from "../components/PropertyCard.astro";
+import properties from "../data/properties.json";
+import { ArrowRight, Key, ShieldCheck, TrendingUp, Star } from "lucide-astro";
+
+const featuredProperties = properties.filter((p) => p.featured).slice(0, 6);
+
+const propertyTypes = [
+	{ name: "House", icon: "🏠", count: 124 },
+	{ name: "Unit", icon: "🏢", count: 85 },
+	{ name: "Townhouse", icon: "🏡", count: 42 },
+	{ name: "Land", icon: "🌳", count: 18 },
+];
+
+const howItWorks = [
+	{
+		title: "Search Property",
+		desc: "Browse our extensive list of premium properties across the country.",
+		icon: Search,
+	},
+	{
+		title: "Expert Guidance",
+		desc: "Our top-rated agents provide personalized support for every step.",
+		icon: ShieldCheck,
+	},
+	{
+		title: "Take the Key",
+		desc: "Finalize the deal and step into your new dream home effortlessly.",
+		icon: Key,
+	},
+];
+
+const topAgents = [
+	{
+		name: "Sarah Jenkins",
+		role: "Luxury Property Specialist",
+		image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200",
+		stats: "150+ Properties Sold",
+	},
+	{
+		name: "Michael Chen",
+		role: "Senior Portfolio Manager",
+		image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200",
+		stats: "12 Years Experience",
+	},
+	{
+		name: "Emma Thompson",
+		role: "Heritage & Estate Expert",
+		image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200",
+		stats: "98% Client Satisfaction",
+	},
+];
+import { Search } from "lucide-astro";
+---
+
+<Layout title="Premium Real Estate & Property Listings">
+	<Hero />
+
+	<!-- Property Types -->
+	<section class="py-24 bg-white">
+		<div class="container mx-auto px-4">
+			<div class="text-center mb-16">
+				<h2 class="text-4xl font-bold mb-4">
+					Explore by <span class="text-accent">Property Type</span>
+				</h2>
+				<p class="text-gray-500 max-w-xl mx-auto">
+					Find exactly what you're looking for by browsing our curated
+					categories of premium real estate.
+				</p>
+			</div>
+			<div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+				{
+					propertyTypes.map((type) => (
+						<a
+							href={`/listings?type=${type.name}`}
+							class="group p-8 rounded-2xl border border-gray-100 hover:border-accent hover:shadow-xl transition-all text-center"
+						>
+							<div class="text-5xl mb-6 group-hover:scale-110 transition-transform">
+								{type.icon}
+							</div>
+							<h3 class="text-xl font-bold mb-2 group-hover:text-accent transition-colors">
+								{type.name}s
+							</h3>
+							<p class="text-gray-400 text-sm font-medium">
+								{type.count} Properties
+							</p>
+						</a>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<!-- Featured Properties -->
+	<section class="py-24 bg-background-base">
+		<div class="container mx-auto px-4">
+			<div
+				class="flex flex-col md:flex-row justify-between items-end mb-16"
+			>
+				<div>
+					<h2 class="text-4xl font-bold mb-4">
+						Featured <span class="text-accent">Properties</span>
+					</h2>
+					<p class="text-gray-500 max-w-xl">
+						Our hand-picked selection of the most exclusive
+						properties currently on the market.
+					</p>
+				</div>
+				<a
+					href="/listings"
+					class="mt-6 md:mt-0 px-8 py-3 bg-white border border-gray-200 rounded-xl font-bold hover:bg-primary hover:text-white hover:border-primary transition-all flex items-center group"
+				>
+					Browse All
+					<ArrowRight
+						size={20}
+						class="ml-2 transform group-hover:translate-x-1 transition-transform"
+					/>
+				</a>
+			</div>
+
+			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+				{
+					featuredProperties.map((property) => (
+						<PropertyCard {...property} />
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<!-- How It Works -->
+	<section class="py-24 bg-white border-y border-gray-100">
+		<div class="container mx-auto px-4 text-center">
+			<h2 class="text-4xl font-bold mb-16">
+				How It <span class="text-accent">Works</span>
+			</h2>
+			<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+				{
+					howItWorks.map((step, index) => (
+						<div class="relative px-6">
+							<div class="w-20 h-20 bg-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-8 text-accent">
+								<step.icon size={36} />
+							</div>
+							{index < 2 && (
+								<div class="hidden lg:block absolute top-10 -right-4 w-8 h-px bg-gray-200" />
+							)}
+							<h3 class="text-2xl font-bold mb-4">
+								{step.title}
+							</h3>
+							<p class="text-gray-500 leading-relaxed">
+								{step.desc}
+							</p>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<!-- Top Agents -->
+	<section class="py-24 bg-white overflow-hidden">
+		<div class="container mx-auto px-4">
+			<div class="flex flex-col lg:flex-row items-center gap-16">
+				<div class="lg:w-1/3">
+					<div
+						class="inline-flex items-center space-x-2 text-accent bg-accent/10 px-4 py-1.5 rounded-full text-sm font-bold uppercase tracking-wider mb-6"
+					>
+						<Star size={16} fill="currentColor" />
+						<span>Top Rated Portfolio</span>
+					</div>
+					<h2
+						class="text-4xl lg:text-5xl font-bold mb-8 leading-tight"
+					>
+						Meet Our <span
+							class="text-accent underline decoration-4 underline-offset-8"
+							>Expert</span
+						> Agents
+					</h2>
+					<p class="text-gray-500 text-lg mb-10 leading-relaxed">
+						Our team consists of the most experienced professionals
+						in the industry, dedicated to finding your perfect
+						luxury residence.
+					</p>
+					<a
+						href="#agents"
+						class="inline-flex items-center px-8 py-4 bg-primary text-white rounded-xl font-bold hover:bg-secondary transition-all shadow-lg hover:shadow-primary/30"
+					>
+						View All Agents
+						<ArrowRight size={20} class="ml-2" />
+					</a>
+				</div>
+				<div
+					class="lg:w-2/3 grid grid-cols-1 sm:grid-cols-3 gap-8 w-full"
+				>
+					{
+						topAgents.map((agent) => (
+							<div class="group bg-background-base p-8 rounded-3xl text-center hover:bg-primary transition-all duration-500">
+								<div class="relative w-32 h-32 mx-auto mb-6">
+									<div class="absolute inset-0 bg-accent rounded-full -rotate-6 group-hover:rotate-6 transition-transform" />
+									<img
+										src={agent.image}
+										alt={agent.name}
+										class="relative w-full h-full object-cover rounded-full border-4 border-white shadow-lg"
+									/>
+								</div>
+								<h3 class="text-xl font-bold mb-1 group-hover:text-white transition-colors">
+									{agent.name}
+								</h3>
+								<p class="text-accent font-medium mb-4">
+									{agent.role}
+								</p>
+								<div class="flex items-center justify-center text-xs font-bold text-gray-400 group-hover:text-gray-300">
+									<TrendingUp size={14} class="mr-1.5" />
+									{agent.stats}
+								</div>
+							</div>
+						))
+					}
+				</div>
+			</div>
+		</div>
+	</section>
+</Layout>
